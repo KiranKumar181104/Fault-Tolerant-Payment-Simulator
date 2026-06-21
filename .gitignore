@@ -1,0 +1,13 @@
+# Compiled class file
+*.class
+
+# Log files
+logs/
+*.log
+
+# Project binary directory
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
